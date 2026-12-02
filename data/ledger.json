@@ -5,12 +5,12 @@
    "home": "Atalanta",
    "kickoff": "2026-12-13T14:00:00+00:00",
    "league_id": 135,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
-    "away": 0.1989,
-    "draw": 0.2393,
-    "home": 0.5618
+    "away": 0.1994,
+    "draw": 0.2379,
+    "home": 0.5627
    },
    "result": null
   },
@@ -36,12 +36,12 @@
    "home": "Bologna",
    "kickoff": "2026-12-06T14:00:00+00:00",
    "league_id": 135,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
-    "away": 0.5356,
-    "draw": 0.2448,
-    "home": 0.2196
+    "away": 0.5362,
+    "draw": 0.2439,
+    "home": 0.2199
    },
    "result": null
   },
@@ -74,19 +74,22 @@
     "draw": 0.2474,
     "home": 0.2028
    },
-   "result": null
+   "result": {
+    "away": 1,
+    "home": 0
+   }
   },
   "135|2627|Cagliari|Venezia": {
    "away": "Venezia",
    "home": "Cagliari",
    "kickoff": "2026-12-13T14:00:00+00:00",
    "league_id": 135,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
-    "away": 0.2299,
-    "draw": 0.2904,
-    "home": 0.4797
+    "away": 0.232,
+    "draw": 0.2926,
+    "home": 0.4754
    },
    "result": null
   },
@@ -95,12 +98,12 @@
    "home": "Como",
    "kickoff": "2026-12-13T14:00:00+00:00",
    "league_id": 135,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
-    "away": 0.2123,
-    "draw": 0.2527,
-    "home": 0.5349
+    "away": 0.2129,
+    "draw": 0.2518,
+    "home": 0.5353
    },
    "result": null
   },
@@ -143,12 +146,12 @@
    "home": "Fiorentina",
    "kickoff": "2026-12-06T14:00:00+00:00",
    "league_id": 135,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
-    "away": 0.2779,
-    "draw": 0.2671,
-    "home": 0.4551
+    "away": 0.2758,
+    "draw": 0.2679,
+    "home": 0.4563
    },
    "result": null
   },
@@ -157,12 +160,12 @@
    "home": "Frosinone",
    "kickoff": "2026-12-06T14:00:00+00:00",
    "league_id": 135,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
-    "away": 0.5714,
-    "draw": 0.1803,
-    "home": 0.2483
+    "away": 0.5722,
+    "draw": 0.1797,
+    "home": 0.2481
    },
    "result": null
   },
@@ -188,12 +191,12 @@
    "home": "Genoa",
    "kickoff": "2026-12-06T14:00:00+00:00",
    "league_id": 135,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
-    "away": 0.3181,
-    "draw": 0.2794,
-    "home": 0.4025
+    "away": 0.3187,
+    "draw": 0.2784,
+    "home": 0.4029
    },
    "result": null
   },
@@ -219,12 +222,12 @@
    "home": "Inter",
    "kickoff": "2026-12-13T14:00:00+00:00",
    "league_id": 135,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
-    "away": 0.092,
-    "draw": 0.1404,
-    "home": 0.7676
+    "away": 0.0923,
+    "draw": 0.1399,
+    "home": 0.7678
    },
    "result": null
   },
@@ -233,12 +236,12 @@
    "home": "Juventus",
    "kickoff": "2026-12-13T14:00:00+00:00",
    "league_id": 135,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
-    "away": 0.1092,
-    "draw": 0.1674,
-    "home": 0.7235
+    "away": 0.1095,
+    "draw": 0.1668,
+    "home": 0.7237
    },
    "result": null
   },
@@ -247,12 +250,12 @@
    "home": "Juventus",
    "kickoff": "2026-12-06T14:00:00+00:00",
    "league_id": 135,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
-    "away": 0.1639,
-    "draw": 0.2255,
-    "home": 0.6105
+    "away": 0.1644,
+    "draw": 0.2247,
+    "home": 0.6109
    },
    "result": null
   },
@@ -278,12 +281,12 @@
    "home": "Lazio",
    "kickoff": "2026-12-06T14:00:00+00:00",
    "league_id": 135,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
-    "away": 0.3338,
-    "draw": 0.2573,
-    "home": 0.4089
+    "away": 0.3345,
+    "draw": 0.2559,
+    "home": 0.4096
    },
    "result": null
   },
@@ -309,12 +312,12 @@
    "home": "Lazio",
    "kickoff": "2026-12-13T14:00:00+00:00",
    "league_id": 135,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
-    "away": 0.4667,
-    "draw": 0.2594,
-    "home": 0.2739
+    "away": 0.4674,
+    "draw": 0.2584,
+    "home": 0.2742
    },
    "result": null
   },
@@ -330,19 +333,22 @@
     "draw": 0.2316,
     "home": 0.1656
    },
-   "result": null
+   "result": {
+    "away": 2,
+    "home": 1
+   }
   },
   "135|2627|Lecce|Sassuolo": {
    "away": "Sassuolo",
    "home": "Lecce",
    "kickoff": "2026-12-13T14:00:00+00:00",
    "league_id": 135,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
-    "away": 0.4293,
-    "draw": 0.2734,
-    "home": 0.2973
+    "away": 0.4301,
+    "draw": 0.2718,
+    "home": 0.2981
    },
    "result": null
   },
@@ -368,11 +374,11 @@
    "home": "Milan",
    "kickoff": "2026-12-06T14:00:00+00:00",
    "league_id": 135,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
-    "away": 0.1305,
-    "draw": 0.2175,
+    "away": 0.1299,
+    "draw": 0.218,
     "home": 0.652
    },
    "result": null
@@ -382,12 +388,12 @@
    "home": "Monza",
    "kickoff": "2026-12-06T14:00:00+00:00",
    "league_id": 135,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
-    "away": 0.6858,
-    "draw": 0.1845,
-    "home": 0.1296
+    "away": 0.6863,
+    "draw": 0.1838,
+    "home": 0.1298
    },
    "result": null
   },
@@ -413,12 +419,12 @@
    "home": "Napoli",
    "kickoff": "2026-12-06T14:00:00+00:00",
    "league_id": 135,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
-    "away": 0.1044,
-    "draw": 0.2151,
-    "home": 0.6805
+    "away": 0.1048,
+    "draw": 0.2137,
+    "home": 0.6814
    },
    "result": null
   },
@@ -427,12 +433,12 @@
    "home": "Napoli",
    "kickoff": "2026-12-13T14:00:00+00:00",
    "league_id": 135,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
-    "away": 0.3103,
-    "draw": 0.2786,
-    "home": 0.4111
+    "away": 0.3126,
+    "draw": 0.28,
+    "home": 0.4075
    },
    "result": null
   },
@@ -458,12 +464,12 @@
    "home": "Parma",
    "kickoff": "2026-12-13T14:00:00+00:00",
    "league_id": 135,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
-    "away": 0.4262,
-    "draw": 0.2806,
-    "home": 0.2932
+    "away": 0.4268,
+    "draw": 0.2797,
+    "home": 0.2935
    },
    "result": null
   },
@@ -574,12 +580,12 @@
    "home": "Udinese",
    "kickoff": "2026-12-13T14:00:00+00:00",
    "league_id": 135,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
-    "away": 0.5398,
-    "draw": 0.2052,
-    "home": 0.255
+    "away": 0.5401,
+    "draw": 0.2045,
+    "home": 0.2554
    },
    "result": null
   },
@@ -605,12 +611,12 @@
    "home": "Venezia",
    "kickoff": "2026-12-06T14:00:00+00:00",
    "league_id": 135,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
-    "away": 0.4456,
-    "draw": 0.2713,
-    "home": 0.2832
+    "away": 0.4461,
+    "draw": 0.2703,
+    "home": 0.2835
    },
    "result": null
   },
@@ -619,11 +625,11 @@
    "home": "Alaves",
    "kickoff": "2026-12-06T14:00:00+00:00",
    "league_id": 140,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
-    "away": 0.2684,
-    "draw": 0.2886,
+    "away": 0.2656,
+    "draw": 0.2914,
     "home": 0.4429
    },
    "result": null
@@ -667,12 +673,12 @@
    "home": "Ath Bilbao",
    "kickoff": "2026-12-06T14:00:00+00:00",
    "league_id": 140,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
-    "away": 0.5134,
-    "draw": 0.2513,
-    "home": 0.2354
+    "away": 0.5132,
+    "draw": 0.2517,
+    "home": 0.2351
    },
    "result": null
   },
@@ -681,12 +687,12 @@
    "home": "Ath Madrid",
    "kickoff": "2026-12-06T14:00:00+00:00",
    "league_id": 140,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
-    "away": 0.1963,
-    "draw": 0.2295,
-    "home": 0.5742
+    "away": 0.1961,
+    "draw": 0.2299,
+    "home": 0.574
    },
    "result": null
   },
@@ -695,12 +701,26 @@
    "home": "Ath Madrid",
    "kickoff": "2026-12-13T14:00:00+00:00",
    "league_id": 140,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
-    "away": 0.1186,
-    "draw": 0.2005,
-    "home": 0.6809
+    "away": 0.1183,
+    "draw": 0.2009,
+    "home": 0.6808
+   },
+   "result": null
+  },
+  "140|2627|Barcelona|Ath Madrid": {
+   "away": "Ath Madrid",
+   "home": "Barcelona",
+   "kickoff": "2026-12-02T20:30:00+00:00",
+   "league_id": 140,
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
+   "model_version": "2.0.0",
+   "outcome": {
+    "away": 0.1744,
+    "draw": 0.1875,
+    "home": 0.6381
    },
    "result": null
   },
@@ -709,11 +729,11 @@
    "home": "Barcelona",
    "kickoff": "2026-12-06T14:00:00+00:00",
    "league_id": 140,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
-    "away": 0.0767,
-    "draw": 0.1255,
+    "away": 0.0765,
+    "draw": 0.1257,
     "home": 0.7978
    },
    "result": null
@@ -740,12 +760,12 @@
    "home": "Betis",
    "kickoff": "2026-12-13T14:00:00+00:00",
    "league_id": 140,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
-    "away": 0.1523,
-    "draw": 0.163,
-    "home": 0.6847
+    "away": 0.1521,
+    "draw": 0.1631,
+    "home": 0.6848
    },
    "result": null
   },
@@ -805,12 +825,12 @@
    "home": "Elche",
    "kickoff": "2026-12-13T14:00:00+00:00",
    "league_id": 140,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
-    "away": 0.2944,
-    "draw": 0.25,
-    "home": 0.4557
+    "away": 0.2941,
+    "draw": 0.2505,
+    "home": 0.4554
    },
    "result": null
   },
@@ -819,12 +839,12 @@
    "home": "Espanol",
    "kickoff": "2026-12-13T14:00:00+00:00",
    "league_id": 140,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
-    "away": 0.3343,
-    "draw": 0.2961,
-    "home": 0.3696
+    "away": 0.335,
+    "draw": 0.2993,
+    "home": 0.3657
    },
    "result": null
   },
@@ -840,7 +860,10 @@
     "draw": 0.3367,
     "home": 0.4316
    },
-   "result": null
+   "result": {
+    "away": 0,
+    "home": 0
+   }
   },
   "140|2627|Getafe|Ath Madrid": {
    "away": "Ath Madrid",
@@ -864,12 +887,12 @@
    "home": "Getafe",
    "kickoff": "2026-12-06T14:00:00+00:00",
    "league_id": 140,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
-    "away": 0.2894,
-    "draw": 0.3399,
-    "home": 0.3707
+    "away": 0.2876,
+    "draw": 0.344,
+    "home": 0.3684
    },
    "result": null
   },
@@ -878,12 +901,12 @@
    "home": "La Coruna",
    "kickoff": "2026-12-13T14:00:00+00:00",
    "league_id": 140,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.3769,
-    "draw": 0.2759,
-    "home": 0.3472
+    "draw": 0.2763,
+    "home": 0.3468
    },
    "result": null
   },
@@ -909,12 +932,12 @@
    "home": "Levante",
    "kickoff": "2026-12-13T14:00:00+00:00",
    "league_id": 140,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
-    "away": 0.3271,
-    "draw": 0.2664,
-    "home": 0.4065
+    "away": 0.3269,
+    "draw": 0.267,
+    "home": 0.4061
    },
    "result": null
   },
@@ -974,12 +997,12 @@
    "home": "Malaga",
    "kickoff": "2026-12-13T14:00:00+00:00",
    "league_id": 140,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
-    "away": 0.8629,
+    "away": 0.8631,
     "draw": 0.0899,
-    "home": 0.0473
+    "home": 0.0471
    },
    "result": null
   },
@@ -988,12 +1011,12 @@
    "home": "Osasuna",
    "kickoff": "2026-12-06T14:00:00+00:00",
    "league_id": 140,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
-    "away": 0.3109,
-    "draw": 0.2651,
-    "home": 0.4241
+    "away": 0.3105,
+    "draw": 0.2656,
+    "home": 0.4238
    },
    "result": null
   },
@@ -1053,11 +1076,11 @@
    "home": "Real Madrid",
    "kickoff": "2026-12-13T14:00:00+00:00",
    "league_id": 140,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
-    "away": 0.0848,
-    "draw": 0.1563,
+    "away": 0.0846,
+    "draw": 0.1565,
     "home": 0.7589
    },
    "result": null
@@ -1067,11 +1090,11 @@
    "home": "Santander",
    "kickoff": "2026-12-06T14:00:00+00:00",
    "league_id": 140,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
-    "away": 0.3217,
-    "draw": 0.2161,
+    "away": 0.3214,
+    "draw": 0.2164,
     "home": 0.4622
    },
    "result": null
@@ -1115,11 +1138,11 @@
    "home": "Sevilla",
    "kickoff": "2026-12-06T14:00:00+00:00",
    "league_id": 140,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
-    "away": 0.1508,
-    "draw": 0.2076,
+    "away": 0.1505,
+    "draw": 0.2079,
     "home": 0.6416
    },
    "result": null
@@ -1129,12 +1152,26 @@
    "home": "Sociedad",
    "kickoff": "2026-12-13T14:00:00+00:00",
    "league_id": 140,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
-    "away": 0.229,
-    "draw": 0.284,
-    "home": 0.487
+    "away": 0.2285,
+    "draw": 0.2877,
+    "home": 0.4838
+   },
+   "result": null
+  },
+  "140|2627|Sociedad|Real Madrid": {
+   "away": "Real Madrid",
+   "home": "Sociedad",
+   "kickoff": "2026-12-02T18:00:00+00:00",
+   "league_id": 140,
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
+   "model_version": "2.0.0",
+   "outcome": {
+    "away": 0.5927,
+    "draw": 0.2093,
+    "home": 0.198
    },
    "result": null
   },
@@ -1177,12 +1214,12 @@
    "home": "Vallecano",
    "kickoff": "2026-12-06T14:00:00+00:00",
    "league_id": 140,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
-    "away": 0.2526,
-    "draw": 0.2659,
-    "home": 0.4815
+    "away": 0.2522,
+    "draw": 0.2664,
+    "home": 0.4814
    },
    "result": null
   },
@@ -1208,11 +1245,11 @@
    "home": "Villarreal",
    "kickoff": "2026-12-06T14:00:00+00:00",
    "league_id": 140,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
-    "away": 0.1761,
-    "draw": 0.1904,
+    "away": 0.1758,
+    "draw": 0.1907,
     "home": 0.6335
    },
    "result": null
@@ -1222,11 +1259,11 @@
    "home": "Villarreal",
    "kickoff": "2026-12-13T14:00:00+00:00",
    "league_id": 140,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
-    "away": 0.1808,
-    "draw": 0.2293,
+    "away": 0.1804,
+    "draw": 0.2297,
     "home": 0.5899
    },
    "result": null
@@ -1236,7 +1273,7 @@
    "home": "Arsenal",
    "kickoff": "2026-12-12T15:00:00+00:00",
    "league_id": 39,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.1623,
@@ -1267,7 +1304,7 @@
    "home": "Aston Villa",
    "kickoff": "2026-12-05T15:00:00+00:00",
    "league_id": 39,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.207,
@@ -1279,9 +1316,9 @@
   "39|2627|Aston Villa|Everton": {
    "away": "Everton",
    "home": "Aston Villa",
-   "kickoff": "2026-12-02T20:00:00+00:00",
+   "kickoff": "2026-12-02T20:15:00+00:00",
    "league_id": 39,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.2639,
@@ -1310,9 +1347,9 @@
   "39|2627|Bournemouth|Brighton": {
    "away": "Brighton",
    "home": "Bournemouth",
-   "kickoff": "2026-12-02T20:00:00+00:00",
+   "kickoff": "2026-12-02T20:15:00+00:00",
    "league_id": 39,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.3489,
@@ -1326,7 +1363,7 @@
    "home": "Bournemouth",
    "kickoff": "2026-12-05T15:00:00+00:00",
    "league_id": 39,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.2954,
@@ -1355,9 +1392,9 @@
   "39|2627|Brentford|Arsenal": {
    "away": "Arsenal",
    "home": "Brentford",
-   "kickoff": "2026-12-02T20:00:00+00:00",
+   "kickoff": "2026-12-02T20:15:00+00:00",
    "league_id": 39,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.4603,
@@ -1388,7 +1425,7 @@
    "home": "Brentford",
    "kickoff": "2026-12-05T15:00:00+00:00",
    "league_id": 39,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.4136,
@@ -1402,7 +1439,7 @@
    "home": "Brighton",
    "kickoff": "2026-12-12T15:00:00+00:00",
    "league_id": 39,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.2096,
@@ -1431,9 +1468,9 @@
   "39|2627|Chelsea|Crystal Palace": {
    "away": "Crystal Palace",
    "home": "Chelsea",
-   "kickoff": "2026-12-02T20:00:00+00:00",
+   "kickoff": "2026-12-02T19:30:00+00:00",
    "league_id": 39,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.1973,
@@ -1464,7 +1501,7 @@
    "home": "Chelsea",
    "kickoff": "2026-12-05T15:00:00+00:00",
    "league_id": 39,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.4098,
@@ -1478,7 +1515,7 @@
    "home": "Coventry",
    "kickoff": "2026-12-12T15:00:00+00:00",
    "league_id": 39,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.4995,
@@ -1509,7 +1546,7 @@
    "home": "Coventry",
    "kickoff": "2026-12-02T20:00:00+00:00",
    "league_id": 39,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.2857,
@@ -1540,7 +1577,7 @@
    "home": "Crystal Palace",
    "kickoff": "2026-12-12T15:00:00+00:00",
    "league_id": 39,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.3997,
@@ -1554,7 +1591,7 @@
    "home": "Everton",
    "kickoff": "2026-12-05T15:00:00+00:00",
    "league_id": 39,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.2912,
@@ -1602,7 +1639,7 @@
    "home": "Fulham",
    "kickoff": "2026-12-12T15:00:00+00:00",
    "league_id": 39,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.4084,
@@ -1631,9 +1668,9 @@
   "39|2627|Hull|Nott'm Forest": {
    "away": "Nott'm Forest",
    "home": "Hull",
-   "kickoff": "2026-12-02T20:00:00+00:00",
+   "kickoff": "2026-12-02T19:30:00+00:00",
    "league_id": 39,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.2608,
@@ -1647,7 +1684,7 @@
    "home": "Hull",
    "kickoff": "2026-12-12T15:00:00+00:00",
    "league_id": 39,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.2376,
@@ -1678,7 +1715,7 @@
    "home": "Ipswich",
    "kickoff": "2026-12-12T15:00:00+00:00",
    "league_id": 39,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.5393,
@@ -1709,7 +1746,7 @@
    "home": "Leeds",
    "kickoff": "2026-12-05T15:00:00+00:00",
    "league_id": 39,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.1432,
@@ -1723,7 +1760,7 @@
    "home": "Liverpool",
    "kickoff": "2026-12-12T15:00:00+00:00",
    "league_id": 39,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.2309,
@@ -1752,9 +1789,9 @@
   "39|2627|Liverpool|Sunderland": {
    "away": "Sunderland",
    "home": "Liverpool",
-   "kickoff": "2026-12-02T20:00:00+00:00",
+   "kickoff": "2026-12-02T19:30:00+00:00",
    "league_id": 39,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.1457,
@@ -1768,7 +1805,7 @@
    "home": "Man City",
    "kickoff": "2026-12-12T15:00:00+00:00",
    "league_id": 39,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.1911,
@@ -1797,9 +1834,9 @@
   "39|2627|Man City|Leeds": {
    "away": "Leeds",
    "home": "Man City",
-   "kickoff": "2026-12-02T20:00:00+00:00",
+   "kickoff": "2026-12-02T19:30:00+00:00",
    "league_id": 39,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.1921,
@@ -1830,7 +1867,7 @@
    "home": "Man United",
    "kickoff": "2026-12-05T15:00:00+00:00",
    "league_id": 39,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.1934,
@@ -1859,9 +1896,9 @@
   "39|2627|Newcastle|Man United": {
    "away": "Man United",
    "home": "Newcastle",
-   "kickoff": "2026-12-02T20:00:00+00:00",
+   "kickoff": "2026-12-02T20:15:00+00:00",
    "league_id": 39,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.282,
@@ -1875,7 +1912,7 @@
    "home": "Newcastle",
    "kickoff": "2026-12-05T15:00:00+00:00",
    "league_id": 39,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.2112,
@@ -1889,7 +1926,7 @@
    "home": "Nott'm Forest",
    "kickoff": "2026-12-05T15:00:00+00:00",
    "league_id": 39,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.3955,
@@ -1920,7 +1957,7 @@
    "home": "Sunderland",
    "kickoff": "2026-12-12T15:00:00+00:00",
    "league_id": 39,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.3731,
@@ -1951,7 +1988,7 @@
    "home": "Tottenham",
    "kickoff": "2026-12-05T15:00:00+00:00",
    "league_id": 39,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.5599,
@@ -1963,9 +2000,9 @@
   "39|2627|Tottenham|Fulham": {
    "away": "Fulham",
    "home": "Tottenham",
-   "kickoff": "2026-12-02T20:00:00+00:00",
+   "kickoff": "2026-12-03T20:00:00+00:00",
    "league_id": 39,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.3075,
@@ -2013,7 +2050,7 @@
    "home": "Angers",
    "kickoff": "2026-12-12T14:00:00+00:00",
    "league_id": 61,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.5445,
@@ -2044,7 +2081,7 @@
    "home": "Auxerre",
    "kickoff": "2026-12-12T14:00:00+00:00",
    "league_id": 61,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.3953,
@@ -2075,7 +2112,7 @@
    "home": "Brest",
    "kickoff": "2026-12-12T14:00:00+00:00",
    "league_id": 61,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.1797,
@@ -2089,7 +2126,7 @@
    "home": "Le Havre",
    "kickoff": "2026-12-12T14:00:00+00:00",
    "league_id": 61,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.4364,
@@ -2137,7 +2174,7 @@
    "home": "Lens",
    "kickoff": "2026-12-05T14:00:00+00:00",
    "league_id": 61,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.1088,
@@ -2168,7 +2205,7 @@
    "home": "Lille",
    "kickoff": "2026-12-05T14:00:00+00:00",
    "league_id": 61,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.163,
@@ -2199,7 +2236,7 @@
    "home": "Lorient",
    "kickoff": "2026-12-12T14:00:00+00:00",
    "league_id": 61,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.3814,
@@ -2230,7 +2267,7 @@
    "home": "Lyon",
    "kickoff": "2026-12-13T19:45:00+00:00",
    "league_id": 61,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.3259,
@@ -2278,7 +2315,7 @@
    "home": "Marseille",
    "kickoff": "2026-12-05T14:00:00+00:00",
    "league_id": 61,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.2095,
@@ -2292,7 +2329,7 @@
    "home": "Monaco",
    "kickoff": "2026-12-05T14:00:00+00:00",
    "league_id": 61,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.111,
@@ -2323,7 +2360,7 @@
    "home": "Nice",
    "kickoff": "2026-12-12T14:00:00+00:00",
    "league_id": 61,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.4278,
@@ -2388,7 +2425,7 @@
    "home": "Paris FC",
    "kickoff": "2026-12-05T14:00:00+00:00",
    "league_id": 61,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.2193,
@@ -2419,7 +2456,7 @@
    "home": "Paris SG",
    "kickoff": "2026-12-12T14:00:00+00:00",
    "league_id": 61,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.1457,
@@ -2433,7 +2470,7 @@
    "home": "Rennes",
    "kickoff": "2026-12-05T14:00:00+00:00",
    "league_id": 61,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.2744,
@@ -2447,7 +2484,7 @@
    "home": "Rennes",
    "kickoff": "2026-12-12T14:00:00+00:00",
    "league_id": 61,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.3706,
@@ -2478,7 +2515,7 @@
    "home": "Strasbourg",
    "kickoff": "2026-12-05T14:00:00+00:00",
    "league_id": 61,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.2625,
@@ -2492,7 +2529,7 @@
    "home": "Toulouse",
    "kickoff": "2026-12-05T14:00:00+00:00",
    "league_id": 61,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.5669,
@@ -2540,7 +2577,7 @@
    "home": "Troyes",
    "kickoff": "2026-12-05T14:00:00+00:00",
    "league_id": 61,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.5562,
@@ -2554,7 +2591,7 @@
    "home": "Augsburg",
    "kickoff": "2026-12-05T14:00:00+00:00",
    "league_id": 78,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.2873,
@@ -2602,7 +2639,7 @@
    "home": "Bayern Munich",
    "kickoff": "2026-12-05T14:00:00+00:00",
    "league_id": 78,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.0633,
@@ -2616,7 +2653,7 @@
    "home": "Dortmund",
    "kickoff": "2026-12-12T14:00:00+00:00",
    "league_id": 78,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.1336,
@@ -2664,7 +2701,7 @@
    "home": "Ein Frankfurt",
    "kickoff": "2026-12-05T14:00:00+00:00",
    "league_id": 78,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.2568,
@@ -2695,7 +2732,7 @@
    "home": "Elversberg",
    "kickoff": "2026-12-05T14:00:00+00:00",
    "league_id": 78,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.4964,
@@ -2726,7 +2763,7 @@
    "home": "FC Koln",
    "kickoff": "2026-12-12T14:00:00+00:00",
    "league_id": 78,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.4824,
@@ -2740,7 +2777,7 @@
    "home": "Freiburg",
    "kickoff": "2026-12-05T14:00:00+00:00",
    "league_id": 78,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.2534,
@@ -2788,7 +2825,7 @@
    "home": "Hamburg",
    "kickoff": "2026-12-12T14:00:00+00:00",
    "league_id": 78,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.176,
@@ -2819,7 +2856,7 @@
    "home": "Hoffenheim",
    "kickoff": "2026-12-12T14:00:00+00:00",
    "league_id": 78,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.7357,
@@ -2833,7 +2870,7 @@
    "home": "Leverkusen",
    "kickoff": "2026-12-05T14:00:00+00:00",
    "league_id": 78,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.1329,
@@ -2881,7 +2918,7 @@
    "home": "M'gladbach",
    "kickoff": "2026-12-12T14:00:00+00:00",
    "league_id": 78,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.3993,
@@ -2895,7 +2932,7 @@
    "home": "Mainz",
    "kickoff": "2026-12-12T14:00:00+00:00",
    "league_id": 78,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.3354,
@@ -2926,7 +2963,7 @@
    "home": "Paderborn",
    "kickoff": "2026-12-12T14:00:00+00:00",
    "league_id": 78,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.2322,
@@ -2957,7 +2994,7 @@
    "home": "RB Leipzig",
    "kickoff": "2026-12-05T14:00:00+00:00",
    "league_id": 78,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.1852,
@@ -2971,7 +3008,7 @@
    "home": "Schalke 04",
    "kickoff": "2026-12-05T14:00:00+00:00",
    "league_id": 78,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.6651,
@@ -3019,7 +3056,7 @@
    "home": "Stuttgart",
    "kickoff": "2026-12-12T14:00:00+00:00",
    "league_id": 78,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.1277,
@@ -3033,7 +3070,7 @@
    "home": "Union Berlin",
    "kickoff": "2026-12-05T14:00:00+00:00",
    "league_id": 78,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.3093,
@@ -3081,7 +3118,7 @@
    "home": "Werder Bremen",
    "kickoff": "2026-12-12T14:00:00+00:00",
    "league_id": 78,
-   "logged_at": "2026-12-01T02:06:02.217228+00:00",
+   "logged_at": "2026-12-02T02:33:09.973512+00:00",
    "model_version": "2.0.0",
    "outcome": {
     "away": 0.4826,
