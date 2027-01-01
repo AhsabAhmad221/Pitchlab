@@ -42,6 +42,12 @@ def _availability(e) -> float:
     return 0.0
 
 
+def _once(rate: float) -> float:
+    """P(at least one) for a Poisson rate. With a position-average rate this is the
+    baseline: an average player in that position given the same minutes."""
+    return round(1 - math.exp(-rate), 4)
+
+
 def _name(e) -> str:
     full = f"{e.get('first_name', '')} {e.get('second_name', '')}".strip()
     return full if len(full) <= 20 else e.get("web_name") or full
@@ -50,6 +56,7 @@ def _name(e) -> str:
 class PlayerModel:
     def __init__(self, boot: dict, known_teams: list[str]):
         self.ok = False
+        self.fixtures = (boot or {}).get("_fixtures") or []
         if not boot or "elements" not in boot:
             return
         teams = {t["id"]: t["name"] for t in boot.get("teams", [])}
@@ -96,6 +103,7 @@ class PlayerModel:
                 "exp_min": min(90.0, mins / g) * avail,
                 "xg90": 90 * (xg + pr["xg"] * PSEUDO_MIN_ATTACK / 90) / (mins + PSEUDO_MIN_ATTACK),
                 "xa90": 90 * (xa + pr["xa"] * PSEUDO_MIN_ATTACK / 90) / (mins + PSEUDO_MIN_ATTACK),
+                "prior": pr,
                 "yc90": 90 * (e.get("yellow_cards", 0) + pr["yc"] * PSEUDO_MIN_CARDS / 90)
                         / (mins + PSEUDO_MIN_CARDS),
             }
@@ -110,6 +118,27 @@ class PlayerModel:
 
     def has(self, team: str) -> bool:
         return self.ok and team in self.by_team
+
+    def results(self, season_of) -> dict:
+        """(season, home, away) -> who scored, assisted and was booked, for finished matches.
+
+        FPL counts some assists that official records do not (rebounds, penalties won).
+        """
+        out = {}
+        for fx in self.fixtures:
+            h, a = self.team_name.get(fx.get("team_h")), self.team_name.get(fx.get("team_a"))
+            stats = {s["identifier"]: s for s in fx.get("stats") or []}
+            if not (fx.get("finished") and h and a and fx.get("kickoff_time")
+                    and "goals_scored" in stats):
+                continue
+
+            def ids(*names):
+                return sorted({r["element"] for n in names for side in ("h", "a")
+                               for r in stats.get(n, {}).get(side, []) if r["value"] > 0})
+            out[(season_of(fx["kickoff_time"]), h, a)] = {
+                "score": ids("goals_scored"), "assist": ids("assists"),
+                "card": ids("yellow_cards", "red_cards")}
+        return out
 
     def fixture(self, home: str, away: str, pred: dict) -> dict:
         scorers, assisters, cards, lineups = [], [], [], {}
@@ -127,14 +156,18 @@ class PlayerModel:
                 lam_a = share_a * team_goals * 0.85      # roughly 85% of goals are assisted
                 base = {"player_id": p["player_id"], "name": p["name"], "team": team,
                         "side": side}
+                mins = p["exp_min"] / 90
                 scorers.append({**base, "probability": round(1 - math.exp(-lam_g), 4),
                                 "expected": round(lam_g, 3),
+                                "baseline": _once(p["prior"]["xg"] * mins),
                                 "start_probability": p["start_probability"]})
-                assisters.append({**base, "probability": round(1 - math.exp(-lam_a), 4)})
+                assisters.append({**base, "probability": round(1 - math.exp(-lam_a), 4),
+                                  "baseline": _once(p["prior"]["xa"] * mins)})
                 if team_cards is not None:
                     share_c = p["yc90"] * p["exp_min"] / 90 / self.team_yc[team]
                     lam_c = share_c * team_cards
                     cards.append({**base, "probability": round(1 - math.exp(-lam_c), 4),
+                                  "baseline": _once(p["prior"]["yc"] * mins),
                                   "referee_multiplier": tc.get("referee_multiplier", 1.0)})
             gk = sorted([p for p in ps if p["position"] == "GK"], key=lambda p: -p["start_probability"])[:1]
             out = sorted([p for p in ps if p["position"] != "GK"], key=lambda p: -p["start_probability"])[:10]

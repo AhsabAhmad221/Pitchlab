@@ -305,7 +305,7 @@ td .who{display:block;overflow:hidden;text-overflow:ellipsis}
 
 <script>
 const DATA = /*__PITCHLAB_DATA__*/null;
-const LEGAL = [{"h": "What this is", "b": "PitchLab is a statistical information tool. It does not accept, place, settle or facilitate bets, it holds no money, and it has no commercial relationship with any wagering operator."}, {"h": "How the numbers are made", "b": "Every figure is a probability produced by a statistical model from publicly available past results. Probabilities are estimates about future events, not statements of fact and not guarantees. The grounds for them are published in full on the Accuracy tab: each forecast is written to a ledger before kickoff, scored after the match, and measured by log loss, Brier score and calibration against a baseline."}, {"h": "Not advice", "b": "Nothing here is betting, financial or professional advice, and nothing here is a recommendation to place a bet."}, {"h": "Age", "b": "Intended for adults 18 and over."}, {"h": "Privacy", "b": "No accounts, no tracking, no analytics and no cookies. The app collects no personal information."}, {"h": "Support", "b": "If gambling is causing you harm, GambleAware NSW offers free, confidential support on 1800 858 858."}];
+const LEGAL = [{"h": "What this is", "b": "PitchLab is a statistical information tool. It does not accept, place, settle or facilitate bets, it holds no money, and it has no commercial relationship with any wagering operator."}, {"h": "How the numbers are made", "b": "Every figure is a probability produced by a statistical model from publicly available past results. Probabilities are estimates about future events, not statements of fact and not guarantees. The grounds for them are published in full on the Accuracy tab: result, goals, corner, card and listed player forecasts are written to a ledger before kickoff, scored after the match, and measured against a baseline. Likeliest scores and predicted lineups are not scored."}, {"h": "Not advice", "b": "Nothing here is betting, financial or professional advice, and nothing here is a recommendation to place a bet."}, {"h": "Age", "b": "Intended for adults 18 and over."}, {"h": "Privacy", "b": "No accounts, no tracking, no analytics and no cookies. The app collects no personal information."}, {"h": "Support", "b": "If gambling is causing you harm, GambleAware NSW offers free, confidential support on 1800 858 858."}];
 const HELP = {"name": "GambleAware NSW", "phone": "1800 858 858", "url": "https://www.gambleaware.nsw.gov.au", "national": "https://www.gamblinghelponline.org.au"};
 
 
@@ -552,9 +552,9 @@ function openDetail(id){
       <div class="body">
         <p><b>Probabilities, not tips.</b> These are statistical estimates
         about future events, not predictions of fact and not advice to bet.
-        Every one was written to a ledger before kickoff and is scored on the
-        Accuracy tab, so the grounds for them are published rather than
-        claimed.</p>
+        Result, goals, corner, card and player chances are written to a ledger
+        before kickoff and scored on the Accuracy tab. Likeliest scores and
+        predicted lineups are not scored.</p>
         ${f.has_players ? `<p><b>Player numbers</b> use each player's own rate
         adjusted for this opponent's defence. Head-to-head records are shown on
         the Styles tab but barely weighted: four to eight career meetings cannot
@@ -587,6 +587,40 @@ function openDetail(id){
 }
 
 /* -------------------------------------------------------------- accuracy */
+const MARKET_NAMES = {over25:'Over 2.5 goals', btts:'Both teams score', corners:'Total corners',
+  cards:'Over 3.5 cards', score:'Player to score', assist:'Player to assist', card:'Player booked'};
+
+/* Settled count and skill against the plain average; no verdict on tiny samples. */
+function marketRows(ms, unit){
+  return Object.entries(MARKET_NAMES).filter(([k]) => ms && ms[k]).map(([k, name]) => {
+    const m = ms[k];
+    const v = !m.n ? '–' : m.n < 50 ? 'too early'
+      : (m.skill_vs_baseline > 0 ? '+' : '') + (m.skill_vs_baseline * 100).toFixed(1) + '%';
+    return `<div class="kv"><span class="k">${name}</span>
+      <span class="v">${v}<small>${m.n} ${unit}</small></span></div>`;
+  }).join('');
+}
+
+function liveRecord(){
+  const t = DATA.ledger;
+  if (!t || !t.n) return '';
+  return `<section style="margin-top:4px">
+    <div class="hd">Live record <em class="dim">all leagues</em></div>
+    <div class="bigrow">
+      <div><div class="biglab">Results called right</div>
+        <div class="big" style="color:var(--accent)">${t.correct} of ${t.n}</div></div>
+      <div><div class="biglab">Always picking home</div>
+        <div class="big">${t.home_wins} of ${t.n}</div></div>
+    </div>
+    ${t.versions.map(v => `<div class="kv"><span class="k">Model ${esc(v.version)}</span>
+      <span class="v">${pct1(v.correct / v.n)}<small>${v.n} matches</small></span></div>`).join('')}
+    <div class="hd" style="margin-top:16px">Other markets <em class="dim">live, vs average</em></div>
+    ${marketRows(t.markets, 'settled')}
+    <div class="dimnote" style="margin-top:8px">Logged before kickoff from model 3.0.0 on. Above
+      zero beats quoting the plain average; below zero is worse than it.</div>
+  </section>`;
+}
+
 function renderAccuracy(){
   const el = document.getElementById('view-accuracy');
   const lg = league(ACTIVE);
@@ -596,8 +630,9 @@ function renderAccuracy(){
     wire(el, renderAccuracy); return;
   }
   const led = lg.ledger || {n:0};
-  el.innerHTML = picker() + `
+  el.innerHTML = liveRecord() + picker() + `
     <section style="margin-top:4px">
+      <div class="hd">Backtest <em class="dim">${esc(lg.name)}</em></div>
       <div class="bigrow">
         <div><div class="biglab">Skill over baseline</div>
           <div class="big" style="color:var(--accent)">${(b.skill_vs_baseline*100).toFixed(1)}%</div></div>
@@ -620,6 +655,13 @@ function renderAccuracy(){
       <div class="dimnote" style="margin-top:8px">Bars on the diagonal mean a stated
         70% happens about 70% of the time.</div>
     </section>
+
+    ${b.markets ? `<section>
+      <div class="hd">Other markets <em class="dim">backtest, vs average</em></div>
+      ${marketRows(b.markets, 'matches')}
+      <div class="dimnote" style="margin-top:8px">Player chances have no backtest, only the
+        live record.</div>
+    </section>` : ''}
 
     <section>
       <div class="hd">Live ledger</div>

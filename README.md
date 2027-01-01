@@ -6,9 +6,11 @@
 
 Match, player, corner and card probabilities for the Premier League, La Liga,
 Serie A, Bundesliga and Ligue 1. The site rebuilds itself every six hours from free
-data, and every forecast is written to a public ledger before kickoff and
-scored after the final whistle, so the accuracy claims can be checked rather
-than taken on trust.
+data. Result, goals, corner, card and player forecasts are written to a public
+ledger before kickoff and scored after the final whistle, so the accuracy claims
+can be checked rather than taken on trust. (Markets other than the match result
+are logged from model 3.0.0, January 2027. Likeliest scores and predicted lineups
+are shown but not scored.)
 
 ## What it shows
 
@@ -19,7 +21,7 @@ than taken on trust.
   predicted lineups.
 - **Recent results** next to what the model said beforehand.
 - **Accuracy**: walk-forward backtest (log loss, Brier score, calibration) and
-  the live ledger.
+  the live ledger, for every scored market.
 - **Styles**: eight playing-style dimensions per team, and whether a side
   genuinely changes its game by fixture (tested with a false-discovery correction).
 
@@ -41,7 +43,7 @@ switching the schedule off after 60 quiet days in the off-season. Each run:
    from football-data.co.uk and **openfootball**, and Premier League player data
    from the **Fantasy Premier League** feed;
 3. refits the models and re-runs the backtest;
-4. logs every upcoming forecast to `data/ledger.json`, settles finished matches,
+4. logs upcoming forecasts for every scored market to `data/ledger.json`, settles finished matches,
    and commits the ledger back to the repository;
 5. publishes the site to **GitHub Pages**.
 
@@ -53,14 +55,26 @@ long ago the site was updated, and turns orange after 36 hours.
 
 | Market | Method |
 |---|---|
-| Result, scores, goals | Poisson regression on attack, defence and home advantage; time-weighted (decay 0.0015/day), ridge-shrunk toward average (1.0); Dixon-Coles correction for low-score draws |
-| Corners, cards | Same team model on their own counts, negative-binomial spread fitted per league; per-referee card multiplier with shrinkage |
+| Expected goals | 80% Poisson regression on goals (attack, defence, home advantage; time-weighted, decay 0.0015/day; ridge-shrunk; Dixon-Coles correction), 20% the same model on shots on target |
+| Home/draw/away | 60% from expected goals, 40% from Elo ratings |
+| Over 2.5, both teams to score | From expected goals, then pulled part-way to the league average |
+| Corners, cards | Same team model on their own counts, negative-binomial spread fitted per league; per-referee card multiplier with shrinkage; over/under chances pulled part-way to the league average |
 | Players | FPL xG, xA and booking rates per 90, shrunk toward position averages, scaled by minutes, availability and this match's team expectation |
 | Styles | z-scores on eight dimensions over each side's last 38 matches; situational shifts by Welch t-test with Benjamini-Hochberg correction |
 
-Tuning was done on 2024–26 walk-forward backtests across all five leagues
-(predict each week only from matches before it). Results: 4–9% better log loss
-than each league's base rates, calibration error around 0.02.
+Blend weights and the pull towards average were chosen on August 2023 to June 2025
+only, then checked on 2,506 walk-forward matches from August 2025 to December 2026
+(each week predicted only from matches before it). Log loss against the plain
+league average on those matches:
+
+| Market | Improvement over average |
+|---|---|
+| Home/draw/away | 7.7% (52.2% called right; always picking home gets 44.3%) |
+| Over 3.5 cards | 2.2% |
+| Total corners | 1.3% |
+| Over 2.5 goals | 0.9% (within the range of luck) |
+| Both teams to score | 0.6% |
+| Player chances | no backtest; live record only |
 
 ## Data and attribution
 
@@ -103,7 +117,8 @@ domain under the repository's Settings → Pages.
 | `pipeline/sources.py` | downloads and normalises every data source |
 | `pipeline/names.py` | maps openfootball and FPL team names onto football-data names |
 | `pipeline/ratings.py` | team strength model |
-| `pipeline/markets.py` | per-fixture markets |
+| `pipeline/elo.py` | Elo ratings |
+| `pipeline/markets.py` | per-fixture markets and their scoring |
 | `pipeline/backtest.py` | walk-forward backtest and calibration |
 | `pipeline/styles.py` | style profiles and situational shifts |
 | `pipeline/players.py` | Premier League player markets |

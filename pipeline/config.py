@@ -39,8 +39,19 @@ FD_TIME_ZONE = "Europe/London"
 SITE_URL = "https://ahsabahmad221.github.io/Pitchlab/"
 
 # ------------------------------------------------------------------- model
-MODEL_VERSION = "2.0.0"
-HISTORY_SEASONS = 3          # current season plus the two before it
+MODEL_VERSION = "3.0.0"
+HISTORY_SEASONS = 6          # seasons downloaded; Elo needs the longer run-up
+FIT_SEASONS = 3              # goals, corners and cards use the current season plus two
+
+# Blend weights and shrinkage were chosen on Aug 2023 - Jun 2025 only, then checked
+# on matches since Aug 2025 that played no part in choosing them.
+SOT_WEIGHT = 0.2             # share of expected goals taken from shots on target
+ELO_WEIGHT = 0.4             # share of home/draw/away taken from Elo
+OVER_KEEP = 0.85             # how far over-2.5 may move from the league average (1 = fully)
+BTTS_KEEP = 0.60             # same, both teams to score
+CORNERS_KEEP = 0.55          # same, total corners
+CARDS_KEEP = 0.65            # same, total cards
+
 DECAY_PER_DAY = 0.0015       # Dixon-Coles style time decay (tuned on 2024-26 backtests)
 RIDGE = 1.0                  # shrinks team ratings toward average (helps promoted sides)
 MAX_GOALS = 10

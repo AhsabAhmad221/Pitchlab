@@ -29,8 +29,12 @@ NOTES = {
     "scope": "Match, corner, card and style models run on free match-level data from "
              "football-data.co.uk. Player markets cover the Premier League only and come "
              "from the free Fantasy Premier League feed.",
-    "refresh": "Rebuilt automatically every six hours. Each forecast is logged to the ledger "
-               "before kickoff and scored once the result is in.",
+    "refresh": "Rebuilt automatically every six hours. Home/draw/away, over 2.5, both teams "
+               "to score, corners, cards and the listed player chances are logged before kickoff "
+               "and scored once the result is in. Likeliest scores and lineups are not scored.",
+    "model": "Home/draw/away blends a goals model, shots on target and Elo ratings. Goals, "
+             "corner and card chances are pulled part-way to the league average, which scored "
+             "better on past matches than the raw model.",
     "cards": "Referee strictness is estimated with shrinkage from that official's own "
              "matches; where no referee is appointed yet, card numbers use team rates only.",
     "corners": "Fitted only on matches that carry corner data; corner and card totals allow "
@@ -115,17 +119,18 @@ def build(mode: str, as_of: str | None, out: Path, ledger_path: Path, fpl_file: 
 
     leagues_out, fixtures_out, recent_out = [], [], []
     for lg in C.LEAGUES:
-        df = played[played["league_id"] == lg.id]
+        history = played[played["league_id"] == lg.id]
+        df = history[history["kickoff"] >= markets.window_start(now)]
         if df.empty:
             log.warning("%s: no data, skipped", lg.name)
             continue
-        lm = markets.fit_league(df, now)
+        lm = markets.fit_league(history, now)      # the longer history is for Elo
         if lm is None:
             log.warning("%s: too little data to fit", lg.name)
             continue
 
         bt_start = pd.Timestamp(f"{start_year - 1}-07-01", tz="UTC")
-        bt, bt_preds = backtest.run(df, bt_start, now)
+        bt, bt_preds = backtest.run(history, bt_start, now)
         log.info("%s backtest: %s matches, skill %.3f", lg.name, bt.get("n_matches"),
                  bt.get("skill_vs_baseline", float("nan")))
 
@@ -142,6 +147,9 @@ def build(mode: str, as_of: str | None, out: Path, ledger_path: Path, fpl_file: 
         top = set(sit.get("top_third", []))
 
         pm = PlayerModel(boot, teams) if (lg.id == 39 and boot) else None
+        if pm and pm.ok:
+            log.info("Ledger: %d matches' player markets settled",
+                     ledger.settle_players(led, lg.id, pm.results(season_of)))
 
         n_fx = 0
         for r in up.itertuples() if len(up) else []:
@@ -220,6 +228,7 @@ def build(mode: str, as_of: str | None, out: Path, ledger_path: Path, fpl_file: 
         "multi": True,
         "leagues": leagues_out,
         "fixtures": sorted(fixtures_out, key=lambda f: f["kickoff"]),
+        "ledger": ledger.overall(led),
         "recent": sorted(recent_out, key=lambda f: f["kickoff"], reverse=True),
         "model_notes": NOTES,
     }
